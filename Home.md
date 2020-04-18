@@ -18,6 +18,12 @@ It serves GraphQL endpoints for the following structures:
 
 ## Data model
 
+| Field         | Type           | Example                            |
+| ------------- | -------------- | ---------------------------------- |
+| Name          | String         | Business Group                     |
+| Description   | String         | A group for business-minded people |
+| Address       | Address        | n/a                                |
+
 ## API endpoint
 
 # Notifications
