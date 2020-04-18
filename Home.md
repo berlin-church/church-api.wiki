@@ -6,6 +6,12 @@ It serves GraphQL endpoints for the following structures:
 
 ## Data model
 
+| Field         | Type           | Example                      |
+| ------------- | -------------- | ---------------------------- |
+| Name          | String         | For Her                      |
+| Description   | String         | A special evening For Her    |
+| Address       | Address        | n/a                          |
+
 ## API endpoint
 
 # Groups
@@ -25,3 +31,7 @@ It serves GraphQL endpoints for the following structures:
 ## Data model
 
 ## API endpoint
+
+# Addresses
+
+TBD, See here for an example: https://docs.commercetools.com/http-api-types#address
