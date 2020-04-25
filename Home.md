@@ -14,19 +14,20 @@ It serves GraphQL endpoints for the following structures:
 | Description   | String         |                              |
 | Address       | String         | n/a                          |
 | Speaker       | String         |                              |
-| Date *        | timestamp      |                              |
+| Start Date *  | timestamp      |                              |
+| End Date      | timestamp      |                              |
 | Form ID       | Number         | Reference to form            |
 
 # Forms
 
 ## Data model
 
-| Field         | Type           | Example                      |
-| ------------- | -------------- | ---------------------------- |
-| ID            | Number         |
-| Name          | String         | For Her                      |
-| Description   | String         | A special evening For Her    |
-| Configuration | String         | JSON type field.             |
+| Field         | Type           | Example                         |
+| ------------- | -------------- | ------------------------------- |
+| ID            | Number         |                                 |
+| Name          | String         |                                 |
+| Description   | String         | Meta information about the form |
+| Configuration | String         | JSON type field.                |
 
 ## API endpoint
 
