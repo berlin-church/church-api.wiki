@@ -40,7 +40,7 @@ It serves GraphQL endpoints for the following structures:
 | ------------- | -------------- | ---------------------------- |
 | Name          | String         | For Her                      |
 | Description   | String         | A special evening For Her    |
-| Address       | Address        | n/a                          |
+| JSONForm      | String         | n/a                          |
 
 ## API endpoint
 
