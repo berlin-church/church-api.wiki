@@ -16,6 +16,8 @@ It serves GraphQL endpoints for the following structures:
 | Speaker       | String         |                              |
 | Start Date *  | timestamp      |                              |
 | End Date      | timestamp      |                              |
+| Image URL     | String         |                              |
+| Published     | Boolean        |                              |
 | Form ID       | Number         | Reference to form            |
 
 # Forms
@@ -69,6 +71,8 @@ It serves GraphQL endpoints for the following structures:
 | Subtitle      | String         |                                    |
 | Description   | String         |                                    |
 | Address       | String         |                                    |
+| Published     | Boolean        |                                    |
+| Image URL     | String         |                                    |
 | Form ID *     |                |                                    |
 
 ## API endpoint
