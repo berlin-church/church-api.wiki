@@ -36,6 +36,12 @@ It serves GraphQL endpoints for the following structures:
 
 ## Data model
 
+| Field         | Type           | Example                      |
+| ------------- | -------------- | ---------------------------- |
+| Name          | String         | For Her                      |
+| Description   | String         | A special evening For Her    |
+| Address       | Address        | n/a                          |
+
 ## API endpoint
 
 # Addresses
