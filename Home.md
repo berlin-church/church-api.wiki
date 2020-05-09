@@ -35,6 +35,60 @@ It serves GraphQL endpoints for the following structures:
 
 ## API endpoint
 
+## Form configuration
+
+Inspired by [schemaform.io](http://schemaform.io)
+
+### Schema to form type
+
+| Schema             |   Form type  |
+|:-------------------|:------------:|
+| "type": "string"   |   text       |
+| "type": "number"   |   number     |
+| "type": "boolean"  |   checkbox   |
+| "type": "object"   |   fieldset   |
+| "type": "string" and a "enum" | select |
+| "type": "array" and a "enum" in array type | checkboxes |
+| "type": "array" | array |
+
+### Form configuration
+
+`{
+  "title": "Form title",
+  "properties": {
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "email": {
+      "title": "Email",
+      "type": "string",
+      "pattern": "^\\S+@\\S+$",
+      "description": "We will send you updates."
+    },
+    "comment": {
+      "title": "Comment",
+      "type": "string",
+      "maxLength": 20,
+      "validationMessage": "What's up?"
+    }
+    "phone": {
+      "title" : "Phone",
+      "type": "number"
+    },
+    "privacy": {
+      "title" : "I read and understood the Privacy Agreement"
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "phone",
+    "privacy"
+  ]
+}`
+
 # Members
 
 ## Data model
