@@ -53,7 +53,8 @@ Inspired by [schemaform.io](http://schemaform.io)
 
 ### Form configuration
 
-`{
+```javascript
+{
   "title": "Form title",
   "properties": {
     "name": {
@@ -87,7 +88,8 @@ Inspired by [schemaform.io](http://schemaform.io)
     "phone",
     "privacy"
   ]
-}`
+}
+```
 
 # Members
 
