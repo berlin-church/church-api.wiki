@@ -29,9 +29,8 @@ It serves GraphQL endpoints for the following structures:
 | ID            | Number         |                                 |
 | Name          | String         |                                 |
 | Description   | String         | Meta information about the form |
-| Configuration | JSON.          |                                 |
+| Configuration | JSON           |                                 |
 | Event ID      | Number         |                                 |
-| Group ID      | Number         |                                 |
 
 ## API endpoint
 
